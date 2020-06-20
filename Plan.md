@@ -5,7 +5,7 @@ Actual date of completion: n/a
 
 **Requirements, Use Case Diagram & Activity Diagram**  
 Planned date of completion:> 17.06.2020  
-Actual date of completion:> n/a
+Actual date of completion:> 20.06.2020
   
   
 **Class diagram**  
